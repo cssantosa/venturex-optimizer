@@ -1,0 +1,4 @@
+project_id = "rqogreszbrvbfwxrmtnn"
+
+[functions.serpapi-flight-search]
+verify_jwt = false
